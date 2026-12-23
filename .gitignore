@@ -1,0 +1,7 @@
+__pycache__/
+*.luac
+# personal flight data, if copied back from the radio
+logbook.csv
+models.csv
+pilots.txt
+active.txt

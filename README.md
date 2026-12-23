@@ -9,6 +9,7 @@ and black-and-white ones (Boxer, Zorro, Pocket, TX12, MT12) on EdgeTX 2.9 or lat
 | Radio | Firmware |
 |---|---|
 | RadioMaster TX16S (4-in-1 module) | EdgeTX 2.9.2 "Providence" |
+| RadioMaster TX15 (ELRS) | EdgeTX 2.12.0 "Queen Anne's Revenge" |
 
 Other radios and versions have only been tested in a mock radio. If you try one, please
 open an issue to say how it went.

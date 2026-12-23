@@ -139,3 +139,7 @@ In the flight list, `G2` is a real Group 2 flight, `S2` is Group 2 sim time, and
 
 `pip install lupa pillow`, then `python tests/test_logbook.py`. This runs the scripts
 in a mock radio, not real firmware.
+
+## License
+
+[MIT](LICENSE)

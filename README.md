@@ -4,6 +4,15 @@ Logs every flight on the radio: date, start, finish, duration, UAS group (1-4),
 real flight or simulator, model name and pilot. Written for color radios (TX16S, TX15)
 and black-and-white ones (Boxer, Zorro, Pocket, TX12, MT12) on EdgeTX 2.9 or later.
 
+## Tested on
+
+| Radio | Firmware |
+|---|---|
+| RadioMaster TX16S (4-in-1 module) | EdgeTX 2.9.2 "Providence" |
+
+Other radios and versions have only been tested in a mock radio. If you try one, please
+open an issue to say how it went.
+
 ## Screenshots
 
 These are previews with example data, drawn by running the scripts in a mock radio.

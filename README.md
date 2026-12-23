@@ -4,6 +4,30 @@ Logs every flight on the radio: date, start, finish, duration, UAS group (1-4),
 real flight or simulator, model name and pilot. Written for color radios (TX16S, TX15)
 and black-and-white ones (Boxer, Zorro, Pocket, TX12, MT12) on EdgeTX 2.9 or later.
 
+## Screenshots
+
+These are previews with example data, drawn by running the scripts in a mock radio.
+Fonts and colors on your radio will differ a little.
+
+**Home screen widget** (color radios): small, stopped and logging
+
+<img src="docs/images/widget_home_480x272.png" width="180" alt="Small home screen widget, green, showing 0:12:34, pilot Alex, logging">
+<img src="docs/images/widget_start_480x272.png" width="320" alt="Full screen widget with a green START button and pilot, group and type selectors">
+<img src="docs/images/widget_stop_480x272.png" width="320" alt="Full screen widget with a running timer and a red STOP button">
+
+**Pilot Logbook tool** on a color radio
+
+<img src="docs/images/totals_480x272.png" width="400" alt="Totals page: flight count and time per group and for sim">
+<img src="docs/images/flights_480x272.png" width="400" alt="Flights page: date, start, finish, duration, group and model">
+<img src="docs/images/pilots_480x272.png" width="400" alt="Pilots page: list of pilots, a star marks who is flying">
+<img src="docs/images/setup_480x272.png" width="400" alt="Setup page: group, type, arm source and live arm state">
+
+**The same tool** on a black-and-white radio
+
+<img src="docs/images/bw_totals_128x64.png" width="260" alt="Totals page on a black-and-white screen">
+<img src="docs/images/bw_flights_128x64.png" width="260" alt="Flights page on a black-and-white screen">
+<img src="docs/images/bw_setup_128x64.png" width="260" alt="Setup page on a black-and-white screen">
+
 ## Install or update
 
 1. Copy the `SCRIPTS` and `WIDGETS` folders from `SDCARD` onto the root of the radio's
@@ -138,7 +162,7 @@ In the flight list, `G2` is a real Group 2 flight, `S2` is Group 2 sim time, and
 ## Tests
 
 `pip install lupa pillow`, then `python tests/test_logbook.py`. This runs the scripts
-in a mock radio, not real firmware.
+in a mock radio, not real firmware. `python tests/screenshots.py` redraws the pictures above.
 
 ## License
 
